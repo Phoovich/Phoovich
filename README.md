@@ -13,6 +13,7 @@ board under it, and how to make that path fast.
 | [13-bit CPU](https://drive.google.com/drive/folders/1NaX2HGdm9HOAVY_MtN9cnsUh4VlL5Opl) | CPU built from logic gates in the Digital simulator: 5-bit opcode, 32 instructions, square-and-multiply unit. Team of 4, year 1. | Digital, espresso |
 | [psbt-inspector](https://github.com/Phoovich/psbt-inspector) | Terminal UI that decodes Bitcoin PSBTs and builds multisig addresses. 98 tests. | Rust, ratatui |
 | [live-subtitle-new](https://github.com/RightTechLab/live-subtitle-new) | Live English and Thai translation boards for conference stages. Ran on three stages at Bitcoin Thailand 2026. Right Tech Lab work. | TypeScript, Azure Speech, Gemini Live |
+| [mekha](https://github.com/RightTechLab/mekha) | Lightning wallet app for merchants. I wrote 61 of the 75 commits on main. Right Tech Lab work. | TypeScript, Expo, React Native |
 | [AQMS](https://github.com/Phoovich/AQMS) | ESP32 air-quality monitor that uploads to NETPIE and Firebase. | C++, PlatformIO |
 
 ## Contact
